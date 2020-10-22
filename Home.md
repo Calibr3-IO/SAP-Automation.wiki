@@ -1,1 +1,1 @@
-Welcome to the SAP-Automation wiki!
+This includes folders with their setup files for each of the different use cases for automation for the *SAP* program. It works externally from the code written in AutoHotKey (**AHK**) language.
